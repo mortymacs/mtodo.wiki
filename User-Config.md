@@ -9,7 +9,9 @@ dark=<true|false>
 ```
 
 **Note:** Currently this version has `default` and `light` themes which you can use them.
+
 **Note:** `dark` config is the gnome `dark mode` style.
+
 **Note:** Style name is the css file name but without extension.
 
 
