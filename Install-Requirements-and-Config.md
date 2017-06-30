@@ -1,10 +1,8 @@
-###Install Requirements
-
+### Install Requirements
 To run `mtodo` you should install its requirements `python3`, `gtk3` and `python-gobject` in your Linux distribution.
 Please check your distribution package names.
 
-###Config
-
+### Config
 To **config** `mtodo`, Change `~/.mtodo/mtodo` file:
 
 ```
