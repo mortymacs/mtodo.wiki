@@ -1,7 +1,7 @@
-Welcome to the MTodo wiki!
-===
+To **install** `mtodo` you need to install `python3`, `gtk3` and `python-gobject` in your Linux distribution.
+Please check your distribution package names.
 
-To config `mtodo`, Change `~/.mtodo/mtodo` file:
+To **config** `mtodo`, Change `~/.mtodo/mtodo` file:
 
 ```
 style=<STYLE NAME>
