@@ -10,9 +10,9 @@ style=<STYLE NAME>
 dark=<true|false>
 ```
 
-**Note:** Currently this version has `default` and `light` themes which you can use them.
+**Note:** Currently this version has `default`, `sharpviolet`, `system` and `light` themes which you can use them.
 
-**Note:** `dark` config is the gnome `dark mode` style.
+**Note:** `dark` config is the gnome `dark mode` style. You can set your theme `system` and enable dark in the app by setting it `true`.
 
 **Note:** Style name is the css file name but without extension.
 
